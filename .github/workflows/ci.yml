@@ -199,7 +199,7 @@ jobs:
           # The node image of .github/workflows/worker.yml. Renovate moves
           # the two in one pull request (group "node image").
           # tag: 24-alpine
-          IMAGE: docker.io/library/node:24-alpine@sha256:da569d43a16b0fb87cfd57abdbf55e8bf7175a19683ebca4328bbddb68061a4c
+          IMAGE: docker.io/library/node:24-alpine@sha256:c20202e30389495313c0525dea9595a486ff2b09dda6bdf40bf95706e2498a54
         run: |
           docker run --rm -v "$PWD:/work:ro" -v "$RUNNER_TEMP/tools:/tools:ro" -w /work \
             -e TESTS_REQUIRE_TOOLS='node bash' "$IMAGE" \
