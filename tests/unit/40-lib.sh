@@ -72,7 +72,7 @@ refused "a line that is not key = value" "$work/t6/x86_64-core.conf"
 # The keys that set verify's trust root
 #---------------------------------------------------------------------------#
 # tag: aarch64
-IMG='ghcr.io/pkgforge-dev/archlinux:aarch64@sha256:6ef12dde3505e3e2daf1132d96460a449a11bcf19626f5af90f28c81bcc216c0'
+IMG='ghcr.io/pkgforge-dev/archlinux:aarch64@sha256:9606eea9caf47a0d4a21f9667c64c2a773cfc2e0d3fc2c7a494b676c22c2155f'
 # trust NAME LINES...: a target file of x86_64 extra, with x86_64-core beside it
 trust() {
   local d="$work/trust-$1"
